@@ -1,0 +1,19 @@
+ button{
+    padding: 10px 25px  ;
+
+}
+.form{
+    gap:20px
+}
+.name,.email,.number{
+    margin-bottom: 20px;
+}
+.number input{
+    padding:12px;
+}
+.email input{
+    padding:12px;
+}
+.name input{
+    padding:12px;
+}
